@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Scrollable CRUD Controls -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Employee CRUD"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textAlignment="center"
+                android:layout_marginBottom="20dp"
+                android:textColor="@color/black" />
+
+            <!-- Fetch All Button -->
+            <EditText
+                android:id="@+id/etCreateAge"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/white"
+                android:hint="Employee Age"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnFetchAll"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="FETCH ALL Employees"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <!-- CREATE Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#F5F5F5"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="CREATE Employee"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/etCreateName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Employee Name"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/etCreatePhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Employee Phone"
+                    android:inputType="phone"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnCreate"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="CREATE Employee"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- READ Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#F5F5F5"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/etGetById"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:hint="Enter ID"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnGetById"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:text="READ"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- UPDATE Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#F5F5F5"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="UPDATE Employee"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp" />
+
+                <EditText
+                    android:id="@+id/etUpdateId"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Employee ID"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/etUpdateName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="New Name"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/etUpdateAge"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="New Age"
+                    android:inputType="number"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/etUpdatePhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="New Phone"
+                    android:inputType="phone"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnUpdate"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="UPDATE Employee"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- DELETE Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="#F5F5F5"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/etDeleteId"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:hint="Enter ID to Delete"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@color/white"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnDelete"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:text="DELETE"
+                    android:textStyle="bold"
+                    android:backgroundTint="#FF6B6B" />
+            </LinearLayout>
+
+            <!-- Messages -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#4CAF50"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="#E8F5E9"
+                android:visibility="gone"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tvError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#F44336"
+                android:textSize="14sp"
+                android:padding="12dp"
+                android:background="#FFEBEE"
+                android:visibility="gone"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Selected Employee Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cvSelectedEmployee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Selected Employee"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginBottom="8dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="4dp">
+                        <TextView
+                            android:layout_width="60dp"
+                            android:layout_height="wrap_content"
+                            android:text="ID:"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvSelectedId"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="-" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="4dp">
+                        <TextView
+                            android:layout_width="60dp"
+                            android:layout_height="wrap_content"
+                            android:text="Name:"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvSelectedName"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="-" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="4dp">
+                        <TextView
+                            android:layout_width="60dp"
+                            android:layout_height="wrap_content"
+                            android:text="Age:"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvSelectedAge"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="-" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="60dp"
+                            android:layout_height="wrap_content"
+                            android:text="Phone:"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:id="@+id/tvSelectedPhone"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="-" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC" />
+
+    <!-- All Employees List at Bottom (Fixed Height) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All Employees"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:padding="8dp"
+        android:background="#F9F9F9" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvEmployees"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:nestedScrollingEnabled="false" />
+
+</LinearLayout>
+
+
